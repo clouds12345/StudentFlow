@@ -1,0 +1,6 @@
+{
+  "name": "FlowState",
+  "description": "A modern habit planner and schedule optimizer for students, helping balance academics and wellness with intelligent scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
